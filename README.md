@@ -2,9 +2,6 @@
 
 Download pre-extracted email address database from millions of websites worldwide. Get verified business emails, contact lists, and lead generation data instantly.
 
-## Keywords
-website email extractor database, email extractor, extract emails from website, website email scraper, email finder database, business email database, verified email list, email harvester database, website email addresses, email collection database, bulk email extractor, web email scraper, email grabber, website email finder, email extraction tool, lead email database, B2B email list, corporate email database, email marketing database, website email crawler, email discovery database, contact email extractor, email mining database
-
 ## What is Website Email Extractor Database?
 
 Website Email Extractor Database contains millions of verified email addresses extracted from websites across all industries and countries. Perfect for email marketing, lead generation, B2B sales, and business outreach campaigns.
